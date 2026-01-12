@@ -1,0 +1,209 @@
+{
+  "heading": "SE6_Fractions",
+  "topics": [
+    {
+      "heading": "Fractions",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      " Rainfall was below average for 11 out of 12 months. What fraction of the year had below-average rainfall?"
+    ],
+    "options": [
+      { "fraction": { "whole": "", "numerator": 11, "denominator": 12 } },
+      { "fraction": { "whole": "", "numerator": 1, "denominator": 12 } },
+      { "fraction": { "whole": "", "numerator": 12, "denominator": 11 } },
+      { "fraction": { "whole": "", "numerator": 6, "denominator": 12 } }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "If ",
+      { "fraction": { "whole": "", "numerator": 6, "denominator": 8 } },
+      " is converted into an equivalent fraction with a denominator of 16, what is the numerator?"
+    ],
+    "options": [
+      { "text": "9" },
+      { "text": "12" },
+      { "text": "8" },
+      { "text": "10" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "If ",
+      { "fraction": { "whole": "", "numerator": 3, "denominator": 4 } },
+      " = ",
+      { "fraction": { "whole": "", "numerator": "x", "denominator": 28 } }," = ",
+      { "fraction": { "whole": "", "numerator": "y", "denominator": 32 } },", then which is greater x or y?"
+    ],
+    "options": [
+      { "text": "x" },
+      { "text": "y" },
+      { "text": "They are equal" },
+      { "text": "Cannot say" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "A fraction becomes ",
+      { "fraction": { "whole": "", "numerator": 1, "denominator": 2 } },
+      " when both numerator and denominator are divided by 4. What is the original fraction?"
+    ],
+    "options": [
+      { "fraction": { "whole": "", "numerator": 8, "denominator": 15 } },
+      { "fraction": { "whole": "", "numerator": 4, "denominator": 8 } },
+      { "fraction": { "whole": "", "numerator": 12, "denominator": 24 } },
+      { "fraction": { "whole": "", "numerator": 2, "denominator": 4 } }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "On converting the fraction ",
+      { "fraction": { "whole": "", "numerator": 17, "denominator": 4 } },
+      " into a mixed fraction, what is the whole number part?"
+    ],
+    "options": [
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "5" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Between which two whole numbers does ",
+      { "fraction": { "whole": "", "numerator": 5, "denominator": 2 } },
+      " lie?"
+    ],
+    "options": [
+      { "text": "2 and 3" },
+      { "text": "3 and 4" },
+      { "text": "1 and 2" },
+      { "text": "4 and 5" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Which fraction is halfway between ",
+      { "fraction": { "whole": "", "numerator": 1, "denominator": 4 } },
+      " and ",
+      { "fraction": { "whole": "", "numerator": 3, "denominator": 4 } },
+      "?"
+    ],
+    "options": [
+      { "fraction": { "whole": "", "numerator": 1, "denominator": 2 } },
+      { "fraction": { "whole": "", "numerator": 1, "denominator": 4 } },
+      { "fraction": { "whole": "", "numerator": 2, "denominator": 3 } },
+      { "fraction": { "whole": "", "numerator": 3, "denominator": 8 } }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Arrange the fractions ",
+      { "fraction": { "whole": "", "numerator": 3, "denominator": 5 } },
+      ", ",
+      { "fraction": { "whole": "", "numerator": 1, "denominator": 2 } },
+      " and ",
+      { "fraction": { "whole": "", "numerator": 7, "denominator": 10 } },
+      " in descending order."
+    ],
+    "options": [
+      {
+        "text": "7/10, 3/5, 1/2"
+      },
+      {
+        "text": "3/5, 1/2, 7/10"
+      },
+      {
+        "text": "3/5, 7/10, 1/2"
+      },
+      {
+        "text": "None of the above"
+      }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "The fractions in the given images represent?",
+    "options": [
+      { "text": "Improper fractions" },
+      { "text": "Unlike fractions" },
+      { "text": "Like fractions" },
+      { "text": "Unit fractions" }
+    ],
+    "image": "./assests/images/question/25.png",
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "Find the value of X from the following figure. ",
+    "options": [
+      { "text": "1" },
+      { "text": "9" },
+      { "text": "12" },
+      { "text": "21" }
+    ],
+    "image": "./assests/images/question/26.png",
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "______ fourths = 1 whole. So, 5 wholes = ______ fourths",
+    "input": [
+      { "operand": "" },
+      { "operand": "" }
+    ],
+    "answer": ["4","20"]
+  },
+  {
+    "questionNo": 12,
+    "question": "______ eighths = 1 whole. So, 3 wholes = ______ eighths",
+    "input": ["",""],
+    "answer": ["8","24"]
+  },
+  {
+    "questionNo": 13,
+    "question": ["If ",{ "fraction": { "whole": "", "numerator": 72, "denominator": 96 } }," and ",{ "fraction": { "whole": "", "numerator": "x", "denominator": 128 } }," are equivalent fractions, then the value of x is ______"],
+    "input": [""],
+    "answer": ["96"]
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "The largest whole number less than",
+      { "fraction": { "whole": "", "numerator": 48, "denominator": 35 } },
+      " is ______."
+    ],
+    "input": [""],
+    "answer": ["1"]
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "A biscuit tray has 4 rows of 6 biscuits each. Ava eats 8 biscuits. The fraction of the tray that Ava ate is <br>",
+      { "fraction": { "whole": "", "numerator": "______", "denominator": "______" } },"<br>(give your answer in simplest terms)"
+    ],
+    "input": ["",""],
+    "answer": ["1","3"]
+  }
+]
+
+    }
+  ]
+}
